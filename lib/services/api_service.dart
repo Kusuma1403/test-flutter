@@ -1,7 +1,11 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
 
-const baseUrl = 'http://10.0.2.2:8080';
+/// alamat default
+// const baseUrl = 'http://10.0.2.2:8080';
+/// alamat tunnel
+const baseUrl = 'https://scoring-imports-use-richardson.trycloudflare.com';
+
 const headers = {'X-API-KEY': 'latihan123'};
 const jsonHeaders = {...headers, 'Content-Type': 'application/json'};
 const batas = Duration(seconds: 5);
